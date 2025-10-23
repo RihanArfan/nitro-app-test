@@ -1,0 +1,10 @@
+{
+    "$schema": "node_modules/wrangler/config-schema.json",
+    "hyperdrive": [
+        {
+            "binding": "HYPERDRIVE",
+            "id": "hub",
+            "localConnectionString": "postgres://user:password@localhost:5432/nitro-app"
+        }
+    ]
+}

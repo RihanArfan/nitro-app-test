@@ -1,0 +1,2 @@
+overrides:
+  nitropack: link:../../../Library/pnpm/global/5/node_modules/nitropack
